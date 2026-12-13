@@ -1,0 +1,5 @@
+unscored_stratum,scored,events_unscored,refer_unscored,referrals,TP,FP,net_benefit
+1,600,10,None,400,160,240,0.125
+1,600,10,All,600,170,430,0.078125
+4,600,100,None,200,60,140,0.03125
+4,600,100,All,400,160,240,0.125
